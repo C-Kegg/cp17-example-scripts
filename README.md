@@ -17,7 +17,7 @@ I'd recommend testing on a virtual machine to prevent damages to your personal d
 
 ## Contact
 
-For any questions or further information, please contact the CyberPatriot team 17-3039 captain at cadenkegg@icloud.com.
+For any questions or further information, please contact the CyberPatriot team 17-3039 captain at ------.
 
 ---
 
